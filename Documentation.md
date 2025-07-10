@@ -1,6 +1,6 @@
 _**For Developers Documentation**_
 
-# Create Initiadev Admin Dashboard => Dashme
+# Create Dashme
 
 ## Usage
 
