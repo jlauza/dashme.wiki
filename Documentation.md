@@ -1,15 +1,11 @@
 Welcome to the initiadev-dashboard wiki!
 
-# Create Initiadev Dashboard
-
-cd create-initiadev-dashboard
-
-> created by [create-create-app](https://github.com/uetchy/create-create-app).
+# Create DashMe Admin Dashboard
 
 ## Usage
 
 ```bash
-npx create-initiadev-dashboard <app_name>
+npx dashme <app_name>
 ```
 
 ## Test Locally
