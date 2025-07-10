@@ -1,4 +1,4 @@
-Welcome to the initiadev-dashboard wiki!
+_**For Developers Documentation**_
 
 # Create DashMe Admin Dashboard
 
@@ -19,7 +19,7 @@ npm link
 To unlink after test
 
 ```bash
-npm unlink -g create-initiadev-dashboard
+npm unlink -g dashme
 ```
 
 ## Publish
